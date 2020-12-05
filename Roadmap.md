@@ -4,6 +4,8 @@
 
 - [ ] Content moderation.
   - [ ] A web app page for admin to review the clean text before speech synthesis. Show as `string[]` the same as the input to TTS.
+- [ ] Optimization
+  - [ ] put `sox` in the same container as TTS so there's no need for slower dev containers.
 
 ## Misc.
 
