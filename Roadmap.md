@@ -1,3 +1,11 @@
+# HNP Roadmap
+
+## TODO
+
+- [ ] Content moderation.
+  - [ ] A web app page for admin to review the clean text before speech synthesis. Show as `string[]` the same as the input to TTS.
+
+## Misc.
 
 Use protobuff to serialize q msg
 
